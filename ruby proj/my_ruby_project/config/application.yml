@@ -1,0 +1,3 @@
+url: "http://books.toscrape.com/index.html"
+output_file: "output/books.csv"
+log_file: "logs/app.log"
